@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esther O. | WordPress &amp; WooCommerce Developer</title>
+<meta name="description" content="Esther O. looks after WordPress and WooCommerce sites: updates, fixes, new pages and store changes, week after week. Part of Shipwright Studio.">
+<meta name="theme-color" content="#070606">
+<link rel="canonical" href="https://esther-odediran.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://esther-odediran.vercel.app/">
+<meta property="og:title" content="Esther O. | WordPress &amp; WooCommerce Developer">
+<meta property="og:description" content="A WordPress and WooCommerce developer who stays on with your site. Part of Shipwright Studio.">
+<meta property="og:image" content="https://esther-odediran.vercel.app/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23f1e9dc'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-style='italic' font-size='34' text-anchor='middle' fill='%23070606'%3EE%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Hanken+Grotesk:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* Esther's palette, taken from her portrait: the photo's own black, pearl, and a muted rose. One theme only. */
+:root, .dark {
+  --paper: #070606; --surface: #15100e; --ink: #f1e9dc; --muted: #a89b90; --rule: #2c231f;
+  --accent: #dba595; --sun: #f1e9dc;
+  --serif: "Fraunces", Georgia, serif; --sans: "Hanken Grotesk", system-ui, sans-serif;
+}
+.brand__mark { color: #070606; }
+/* Hero: the portrait has no frame. Its background is the page. */
+.hero { position: relative; }
+.hero > * { position: relative; z-index: 1; }
+.hero .portrait {
+  position: absolute; z-index: 0; top: 0; right: 0; height: min(84vh, 820px); width: auto; max-width: 62%;
+  object-fit: cover; object-position: 50% 0;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 30%, #000 88%, transparent 100%), linear-gradient(180deg, #000 62%, transparent 100%);
+  -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent 0, #000 30%, #000 88%, transparent 100%), linear-gradient(180deg, #000 62%, transparent 100%); mask-composite: intersect;
+}
+.name { font-size: clamp(4.6rem, 14vw, 13.5rem); }
+.name__line--2 { justify-content: flex-start; }
+.hero__foot { background: linear-gradient(180deg, rgba(7,6,6,0), #070606 40%); }
+.studio { display: inline-flex; align-items: baseline; gap: .5em; }
+.svc__price { color: var(--accent); }
+@media (max-width: 860px) {
+  .hero .portrait { position: relative; display: block; max-width: none; width: calc(100% + 2 * var(--gutter)); margin: 0 calc(-1 * var(--gutter)); height: auto; max-height: 70vh;
+    -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent 100%); mask-image: linear-gradient(180deg, #000 60%, transparent 100%); }
+  .status { margin-top: -28px; }
+  .name { margin: 20px 0 36px; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work</a>
+
+<div class="loader" aria-hidden="true">
+  <span class="loader__tl eyebrow">Portfolio</span>
+  <span class="loader__tr eyebrow">&copy; 2026</span>
+  <p class="loader__name">Esther <em>O.</em></p>
+  <span class="loader__bl eyebrow">WordPress &amp; WooCommerce developer</span>
+  <span class="loader__count">0</span>
+</div>
+
+<header class="top">
+  <a class="brand" href="#top"><span class="brand__mark">E</span><span class="brand__name">Esther O.</span></a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#work">Sites</a>
+    <a href="#services">Services</a>
+    <a href="#process">How it runs</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="top__tools">
+    <button class="icon-btn menu-btn" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 9h16M4 15h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="portrait" src="assets/esther.jpg" fetchpriority="high" width="1066" height="1280" alt="Esther O., smiling, with long curly hair, against a black background">
+    <p class="status eyebrow"><span class="status__dot"></span>Open to long-term work</p>
+    <h1 class="name">
+      <span class="name__line">Esther</span>
+      <span class="name__line name__line--2"><em>O.</em></span>
+    </h1>
+    <div class="hero__foot">
+      <p class="lede">A WordPress and WooCommerce developer who stays on with your site: updates, fixes, new pages and store changes, week after week.</p>
+      <div class="hero__side">
+        <p class="hero__latest">Part of <a class="u" href="https://nicholas-v-rld.github.io/shipwright-studio/" target="_blank" rel="noreferrer">Shipwright Studio</a>, a small web team.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#work">See the sites <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="u ext" href="https://www.upwork.com/freelancers/~012ec5bad5b09b635d" target="_blank" rel="noreferrer">Hire me on Upwork</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="toolkit" aria-labelledby="toolkit-h">
+    <div class="wrap">
+      <h2 class="title" id="toolkit-h" data-lines>What I work in,<br><em>every week</em></h2>
+      <p class="sub reveal">WordPress, the builders on top of it, and the store and payment tools around it.</p>
+    </div>
+    <div class="marquee" data-dir="1">
+      <div class="marquee__track">
+        <span class="tile"><i style="--i:url(assets/icons/wordpress.svg)"></i>WordPress</span>
+        <span class="tile"><i style="--i:url(assets/icons/woocommerce.svg)"></i>WooCommerce</span>
+        <span class="tile"><i style="--i:url(assets/icons/elementor.svg)"></i>Elementor</span>
+        <span class="tile"><i style="--i:url(assets/icons/wordpress.svg)"></i>Gutenberg</span>
+        <span class="tile"><i style="--i:url(assets/icons/php.svg)"></i>PHP</span>
+        <span class="tile"><i style="--i:url(assets/icons/html5.svg)"></i>HTML</span>
+        <span class="tile"><i style="--i:url(assets/icons/css3.svg)"></i>CSS</span>
+        <span class="tile"><i style="--i:url(assets/icons/javascript.svg)"></i>JavaScript</span>
+        <span class="tile"><i style="--i:url(assets/icons/mysql.svg)"></i>MySQL</span>
+      </div>
+    </div>
+    <div class="marquee" data-dir="-1">
+      <div class="marquee__track">
+        <span class="tile"><i style="--i:url(assets/icons/stripe.svg)"></i>Stripe</span>
+        <span class="tile"><i style="--i:url(assets/icons/paypal.svg)"></i>PayPal</span>
+        <span class="tile"><i style="--i:url(assets/icons/yoast.svg)"></i>Yoast SEO</span>
+        <span class="tile"><i style="--i:url(assets/icons/cloudflare.svg)"></i>Cloudflare</span>
+        <span class="tile"><i style="--i:url(assets/icons/git.svg)"></i>Git</span>
+        <span class="tile"><i style="--i:url(assets/icons/woocommerce.svg)"></i>Checkout</span>
+        <span class="tile"><i style="--i:url(assets/icons/wordpress.svg)"></i>Divi</span>
+        <span class="tile"><i style="--i:url(assets/icons/elementor.svg)"></i>Elementor Pro</span>
+        <span class="tile"><i style="--i:url(assets/icons/wordpress.svg)"></i>Migrations</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sites" id="work" aria-labelledby="sites-h">
+    <div class="wrap">
+      <h2 class="title" id="sites-h" data-lines>Sites built<br><em>with my team</em>.</h2>
+      <p class="sub reveal">Three live sites built at Shipwright Studio. Each card opens the real site.</p>
+      <div class="cards">
+        <a class="card reveal" href="https://www.resiliencetraining.co.uk/" target="_blank" rel="noreferrer">
+          <div class="card__shot"><img decoding="async" src="assets/resilience.jpg" width="1200" height="750" alt="Resilience Development Co homepage: resilience training that delivers measurable change" loading="lazy"></div>
+          <div class="card__head">
+            <div class="card__title"><h3>Resilience Development Co</h3><p class="card__kind">WordPress, Elementor, WooCommerce</p><p class="card__desc">Built with my team: the site for a UK training company, on a Hello Elementor child theme with WooCommerce.</p></div>
+            <span class="card__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </div>
+        </a>
+        <a class="card reveal" href="https://speedyrentals.co.nz/" target="_blank" rel="noreferrer">
+          <div class="card__shot"><img decoding="async" src="assets/speedy.jpg" width="1200" height="750" alt="Speedy Rentals homepage with the car booking form" loading="lazy"></div>
+          <div class="card__head">
+            <div class="card__title"><h3>Speedy Rentals</h3><p class="card__kind">WordPress, Elementor, bookings</p><p class="card__desc">Built with my team: an Auckland car rental site with online booking from the first screen.</p></div>
+            <span class="card__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </div>
+        </a>
+        <a class="card reveal" href="https://www.escuela21.org/" target="_blank" rel="noreferrer">
+          <div class="card__shot"><img decoding="async" src="assets/escuela21.jpg" width="1200" height="750" alt="Escuela21 homepage: driving educational transformation and innovation" loading="lazy"></div>
+          <div class="card__head">
+            <div class="card__title"><h3>Escuela21</h3><p class="card__kind">WordPress, Elementor Pro, Polylang</p><p class="card__desc">Built with my team: a multilingual education site with dynamic content.</p></div>
+            <span class="card__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <h2 class="title" id="services-h" data-lines>One fix,<br>or <em>every week</em>.</h2>
+      <p class="sub reveal">Start with one small job. Most long contracts begin that way.</p>
+      <div class="cards">
+        <article class="svc reveal">
+          <h3>Ongoing WordPress support</h3>
+          <p>Someone who knows your site and is there each week: plugin, theme and core updates, fixes as they come up, new pages, content and store changes. Hours are logged on Upwork's time tracker.</p>
+          <ul class="tags"><li>Updates</li><li>Fixes</li><li>New pages</li><li>Written updates</li></ul>
+          <p class="svc__price">Hourly, part-time or full-time. Pause any time.</p>
+        </article>
+        <article class="svc reveal">
+          <h3>WordPress bug fix</h3>
+          <p>A layout that fell apart, a plugin conflict, a form that stopped sending, an error after an update. I find the cause and fix it on your live site, with a backup first and a written report after.</p>
+          <ul class="tags"><li>WordPress</li><li>Elementor</li><li>Divi</li><li>Gutenberg</li></ul>
+          <p class="svc__price">One bug from $35. Up to three from $80.</p>
+        </article>
+        <article class="svc reveal">
+          <h3>WooCommerce store fix</h3>
+          <p>Checkout and payment errors, shipping and tax rules that charge the wrong amount, products and variations that misbehave, order emails that never arrive. Every fix ends with a test order.</p>
+          <ul class="tags"><li>WooCommerce</li><li>Stripe</li><li>PayPal</li><li>Shipping</li></ul>
+          <p class="svc__price">One store issue from $45. Up to three from $100.</p>
+        </article>
+        <article class="svc reveal">
+          <h3>Monthly maintenance</h3>
+          <p>A full backup, core, theme and plugin updates checked on mobile and desktop, a set number of hours for fixes and small changes from your list, and a short report at the end of the month.</p>
+          <ul class="tags"><li>Backups</li><li>Updates</li><li>Speed</li><li>Security checks</li></ul>
+          <p class="svc__price">From $60 a month for up to three hours.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="process" id="process" aria-labelledby="process-h">
+    <div class="wrap">
+      <div class="head-row">
+        <div>
+          <h2 class="title" id="process-h" data-lines>How a long<br>contract <em>runs</em>.</h2>
+        </div>
+        <a class="u ext reveal" href="https://www.upwork.com/freelancers/~012ec5bad5b09b635d" target="_blank" rel="noreferrer">Every contract runs through Upwork</a>
+      </div>
+      <div class="draw-rule" aria-hidden="true"></div>
+      <ol class="timeline">
+        <li class="step">
+          <p class="step__when eyebrow">Within a day</p>
+          <div><h3>Send the site and your list</h3><p>Tell me what's bothering you about the site. I reply with what I'd fix first and how long each item takes.</p></div>
+        </li>
+        <li class="step">
+          <p class="step__when eyebrow">Before any change</p>
+          <div><h3>A backup, then a staging copy</h3><p>I take a full backup before I touch anything. Risky changes go on a staging copy first, never straight onto your live site.</p></div>
+        </li>
+        <li class="step">
+          <p class="step__when eyebrow">Every session</p>
+          <div><h3>A short written update</h3><p>After each work session you get a note: what I did, what I found, and what comes next. Hours are on Upwork's tracker, so you see what you're paying for.</p></div>
+        </li>
+        <li class="step">
+          <p class="step__when eyebrow">Any time</p>
+          <div><h3>Pause, or send more</h3><p>Quiet month? Pause the contract. New work? Send it over without hiring again.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-h">
+    <div class="wrap about__grid">
+      <figure class="about__photo reveal">
+        <img decoding="async" src="assets/esther-square.jpg" width="900" height="900" alt="Esther O. in a black off-shoulder top, smiling" loading="lazy">
+        <figcaption class="eyebrow">Esther O.<br>WordPress &amp; WooCommerce developer</figcaption>
+      </figure>
+      <div>
+        <h2 class="title" id="about-h" data-lines>The developer who<br><em>stays</em>.</h2>
+        <div class="about__copy reveal">
+          <p>I'm Esther, a WordPress and WooCommerce developer in Abeokuta, Nigeria. I look after sites after they launch: the updates, the fixes, the new pages, and the store changes that keep coming.</p>
+          <p>I work as part of <a class="u" href="https://nicholas-v-rld.github.io/shipwright-studio/" target="_blank" rel="noreferrer">Shipwright Studio</a>, a small web team. The sites on this page were built with that team, and a second developer is on hand when a job needs one, so your site is never waiting on one person.</p>
+          <p>Send me your site and the list of things bothering you. You'll get a plain answer about what I'd fix first.</p>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <ol class="principles">
+        <li class="reveal"><h3>Backup first</h3><p>Nothing changes on your site until there's a full copy I can put back.</p></li>
+        <li class="reveal"><h3>You hear from me</h3><p>A written note after every session, so you never have to ask where things stand.</p></li>
+        <li class="reveal"><h3>You own all of it</h3><p>Your hosting, your logins, your site. I work inside your accounts and leave nothing locked to me.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <div class="wrap contact__grid">
+      <div>
+        <h2 class="title title--xl" id="contact-h" data-lines>Let's keep<br>it <em>working</em>.</h2>
+      </div>
+      <div class="contact__side reveal">
+        <p>Send me your site and the list of things bothering you. I'll reply with what I'd fix first and how long each item takes.</p>
+        <a class="btn btn--big" href="https://www.upwork.com/freelancers/~012ec5bad5b09b635d" target="_blank" rel="noreferrer">Message me on Upwork <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <ul class="facts">
+          <li><span class="eyebrow">Based in</span>Abeokuta, Nigeria (West Africa Time)</li>
+          <li><span class="eyebrow">Availability</span>More than 30 hrs a week</li>
+          <li><span class="eyebrow">Contracts</span>Hourly or fixed price, through Upwork</li>
+          <li><span class="eyebrow">Team</span>Shipwright Studio</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot wrap">
+  <span>&copy; <span id="year">2026</span> Esther O. &middot; Part of <a class="u" href="https://nicholas-v-rld.github.io/shipwright-studio/" target="_blank" rel="noreferrer">Shipwright Studio</a></span>
+  <a class="u" href="#top">Back to top</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
